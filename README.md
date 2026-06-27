@@ -1,6 +1,6 @@
 # How to Create and Customize the Connectors in the Blazor Diagram Component
 
-A quick start Blazor project that shows how to create a connector and connect two nodes programmatically using the [Blazor Diagram](https://www.syncfusion.com/blazor-components/blazor-diagram) component. This project includes a code snippet to create a connector dynamically using a drawing tool. It also includes a code snippet to customize the segment type and decorator shapes of the connectors.
+A quick start Blazor project that shows how to create a connector and connect two nodes programmatically using the [Blazor Diagram](https://www.syncfusion.com/diagram-sdk/blazor-diagram) component. This project includes a code snippet to create a connector dynamically using a drawing tool. It also includes a code snippet to customize the segment type and decorator shapes of the connectors.
  
 Refer to the following documentation to learn about the Blazor Diagram component: 
 https://blazor.syncfusion.com/documentation/diagram/connectors/connectors
@@ -17,4 +17,4 @@ Make sure that you have the compatible versions of [Visual Studio 2022](https://
 ## How to run this application
 To run this application, you need to first clone the `how-to-create-and-customize-the-connectors-in-the-blazor-diagram-component` repository and then open it in Visual Studio 2022. Now, simply build and run your project to view the output.
 
-> Looking for the full Blazor Diagram component overview, features, pricing, and documentation? Visit the [Blazor Diagram](https://www.syncfusion.com/blazor-components/blazor-diagram) page.
+> Looking for the full Blazor Diagram component overview, features, pricing, and documentation? Visit the [Blazor Diagram](https://www.syncfusion.com/diagram-sdk/blazor-diagram) page.
